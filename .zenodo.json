@@ -1,0 +1,43 @@
+{
+  "title": "Chinese–English Cultivation, Xianxia and Wuxia Web Novel Glossary (663 terms)",
+  "description": "<p>An open dataset of 663 terms that English readers meet in translated Chinese web novels, covering cultivation (xiuzhen), xianxia, xuanhuan and wuxia vocabulary. Each entry gives the English term, a URL slug, the Chinese characters, pinyin with tone marks, one of ten categories, a one-sentence plain-English definition and a link to a longer explanation of the term.</p><p>The data is provided as CSV (UTF-8, one row per term) and JSON (a metadata header plus a <em>terms</em> array with the same 663 entries). Both use seven fields: term, slug, chinese, pinyin, category, short_definition, url.</p><p>Maintained alongside the NovelSail Glossary (<a href=\"https://novelsail.com/glossary\">https://novelsail.com/glossary</a>). Browsable version: <a href=\"https://novelsail.github.io/chinese-webnovel-glossary/\">https://novelsail.github.io/chinese-webnovel-glossary/</a>. Suggested uses include glossary tooltips for readers, translation consistency checks, flashcards, Chinese vocabulary study and terminology research.</p>",
+  "creators": [
+    {
+      "name": "NovelSail"
+    }
+  ],
+  "keywords": [
+    "Chinese web novels",
+    "xianxia",
+    "wuxia",
+    "cultivation",
+    "glossary",
+    "translation",
+    "Chinese-English",
+    "terminology",
+    "pinyin",
+    "dataset"
+  ],
+  "license": "mit",
+  "upload_type": "dataset",
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://novelsail.com/glossary",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/novelsail/chinese-webnovel-glossary",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://novelsail.github.io/chinese-webnovel-glossary/",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
