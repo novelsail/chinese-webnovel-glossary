@@ -1,5 +1,7 @@
 # Chinese–English Cultivation, Xianxia and Wuxia Web Novel Glossary (663 terms)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25210900.svg)](https://doi.org/10.5281/zenodo.25210900)
+
 An open-source dataset of **663 Chinese web novel terms** in English, with Chinese characters, pinyin, category, a one-sentence plain-English summary and a link to the matching term page. It covers cultivation (xiuzhen), xianxia, xuanhuan and wuxia vocabulary, and is maintained alongside the [NovelSail Glossary](https://novelsail.com/glossary), where each term has a longer explanation and a list of novels that use it.
 
 The data is provided as **JSON** and **CSV**, so it can be loaded into scripts, spreadsheets, translation tools or reading apps.
